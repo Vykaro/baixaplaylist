@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Build / empacotamento
+build/
+dist/
+*.AppDir/
+*.AppImage
+squashfs-root/
+appimagetool
+ffmpeg-*/
+*.tar.xz
+
+# Configuracao e dados locais — nunca versionar
+config.json
+*.local
+.env
